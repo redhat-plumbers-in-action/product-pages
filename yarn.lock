@@ -1001,13 +1001,13 @@ __metadata:
   linkType: hard
 
 "kerberos@npm:^7.0.0":
-  version: 7.0.0
-  resolution: "kerberos@npm:7.0.0"
+  version: 7.1.0
+  resolution: "kerberos@npm:7.1.0"
   dependencies:
     node-addon-api: "npm:^8.5.0"
     node-gyp: "npm:latest"
     prebuild-install: "npm:^7.1.3"
-  checksum: 10c0/bf23b4a1cdcbfaaf7027fefb9bfa798fbccc04aabfe59a01a3f7b7d18be7a76c683ad514155ba2aa820cdf8f0b7851fed611a4e17bc6fa63a61a3d0c87706062
+  checksum: 10c0/e390f4bbc2413570a884a1d07df751a679b1c8a90031965b57430493e9cd0afb30a2139a35659e31d9d7ae7fd78c313d0fd4d83f9c4403377e809b137fe78f1e
   languageName: node
   linkType: hard
 
